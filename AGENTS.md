@@ -1,11 +1,5 @@
-# Guidance for coding agents
+# Agent guidance
 
-The org-wide guidance in
-<https://github.com/WLAN-Pi/developers/blob/main/agents/AGENTS.md> applies to
-this repository.
+Follow the org-wide agent guidance in [WLAN-Pi/developers](https://github.com/WLAN-Pi/developers/blob/main/agents/AGENTS.md).
 
-## Every change
-
-- Document architectural decisions that are consequential or difficult to
-  infer from the code. Explain why they were made, what constraints they
-  impose and when relevant, their trade-offs. Remove obsolete decisions.
+Target platform: Debian 13 (Trixie) with system Python 3.13. Do not target Python 3.14 or 3.15. Older suites (Bookworm / Python 3.11, Bullseye / Python 3.9) apply only on older suite branches or existing-package bug fixes.
